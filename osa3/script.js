@@ -47,3 +47,15 @@ const tervehdi = (nimi, kieli = "fi") => {
 console.log(tervehdi("Arttu"));
 console.log(tervehdi("Arttu", "en"));
 console.log(tervehdi("Arttu", "sv"));
+
+// Tehtävä 4: FizzBuzz
+for (let i = 1; i <= 30; i++) {
+    console.log(i);
+    if (i % 3 == 0 && i % 5 != 0) {
+        console.log("Fizz");
+    } else if (i % 5 == 0 && i % 3 != 0) {
+        console.log("Buzz");
+    } else if (i % 3 == 0 && i % 5 == 0) {
+        console.log("FizzBuzz");
+    }
+}
