@@ -33,3 +33,17 @@ console.log(arvosana(65));
 console.log(arvosana(76));
 console.log(arvosana(100));
 console.log(arvosana(-2));
+
+// Tehtävä 3: Tervehdys oletusarvolla
+const tervehdi = (nimi, kieli = "fi") => {
+   if (kieli == "en") {
+    return `Hello, ${nimi}!`;
+   } else if (kieli == "sv") {
+    return `Hej, ${nimi}!`;
+   } else {
+       return `Hei, ${nimi}!`;
+   }
+}
+console.log(tervehdi("Arttu"));
+console.log(tervehdi("Arttu", "en"));
+console.log(tervehdi("Arttu", "sv"));
