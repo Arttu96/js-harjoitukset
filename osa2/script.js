@@ -23,7 +23,6 @@ console.log(laskuri);
 //const laskuri=1, Laskurin kasvattaminen ei onnistu, sillä const tyypin muuttujaa ei voi muuttaa sen luomisen jälkeen.
 
 // Tehtävä 4: Tyyppien tutkiminen
-// Keksi ja kokeile. Nämä ovat esimerkkejä ohjeesta:
 console.log(typeof "Hei");     // string
 console.log(typeof 42);        // number
 console.log(typeof true);      // boolean
