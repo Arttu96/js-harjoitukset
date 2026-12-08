@@ -59,3 +59,11 @@ for (let i = 1; i <= 30; i++) {
         console.log("FizzBuzz");
     }
 }
+
+// Tehtävä 5: Puuttuvat tiedot
+const asetukset = { teema: null, fonttikoko: 0 };
+asetukset.teema = "vaalea";
+console.log(`Teema: ${asetukset.teema ?? "vaalea"}`);
+console.log(`Fonttikoko: ${asetukset.fonttikoko ?? 1}`); // ??-operaattori antaa varmuusarvon vain, jos sen arvo on null tai undefined
+console.log(`Teema: ${asetukset.teema || "vaalea"}`);
+console.log(`Fonttikoko: ${asetukset.fonttikoko || 1}`); // ||-operaattori korvaa myös arvot 0, "" ja false
