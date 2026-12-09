@@ -1,0 +1,8 @@
+.korostettu {
+  background: #fff3b0;
+  font-weight: bold;
+}
+
+.piilotettu {
+  display: none;
+}
