@@ -26,3 +26,11 @@ const hinnanMukaan = tuotteet.toSorted((a, b) => b.hinta - a.hinta); // Listaa t
 console.log(hinnanMukaan);
 // Tarkistetaan, että taulukko on yhä alkuperäisessä järjestyksessä
 console.log(tuotteet);
+
+// Tehtävä 5: Kategoriat
+const ryhmat = Object.groupBy(tuotteet, (t) => t.kategoria);
+console.log(`juomat: ${ryhmat.juomat.length} tuotetta`);
+console.log(`herkut: ${ryhmat.herkut.length} tuotetta`);
+
+
+ 
