@@ -32,5 +32,10 @@ const ryhmat = Object.groupBy(tuotteet, (t) => t.kategoria);
 console.log(`juomat: ${ryhmat.juomat.length} tuotetta`);
 console.log(`herkut: ${ryhmat.herkut.length} tuotetta`);
 
-
- 
+// Tehtävä 6: Hinnankorotus
+// Kopioidaan ja muutetaan taulukon hintoja 10 % korkeammaksi
+const kaikki = [...tuotteet];
+const korotetutHinnat = kaikki.map((t) => ({ ...t, hinta: t.hinta * 1.1}));
+console.table(korotetutHinnat);
+// Tarkistetaan, että alkuperäinen taulukko on ennallaan
+console.table(tuotteet);
