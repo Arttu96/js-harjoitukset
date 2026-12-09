@@ -14,3 +14,9 @@ function edullisemmat(raja) {
     return halvat;
 }
 console.table(edullisemmat(3)); // Listaa raja-arvon alittavat tuotteet taulukkoon
+
+// Tehtävä 3: Keskihinta
+const summa = tuotteet.reduce((yht, t) => yht + t.hinta, 0); // Tuotteiden summa
+console.log(summa.toFixed(2));
+const keskihinta = summa / tuotteet.length; // Laskee tuotteiden keskihinnan
+console.log(keskihinta.toFixed(2));
