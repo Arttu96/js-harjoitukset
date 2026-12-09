@@ -20,3 +20,9 @@ const summa = tuotteet.reduce((yht, t) => yht + t.hinta, 0); // Tuotteiden summa
 console.log(summa.toFixed(2));
 const keskihinta = summa / tuotteet.length; // Laskee tuotteiden keskihinnan
 console.log(keskihinta.toFixed(2));
+
+// Tehtävä 4: Järjestys
+const hinnanMukaan = tuotteet.toSorted((a, b) => b.hinta - a.hinta); // Listaa tuotteet järjestyksessä hinnan mukaan kalleimmasta halvimpaan
+console.log(hinnanMukaan);
+// Tarkistetaan, että taulukko on yhä alkuperäisessä järjestyksessä
+console.log(tuotteet);
