@@ -7,3 +7,10 @@ const tuotteet = [
 ];
 const nimet = tuotteet.map((t) => t.nimi);
 console.log(nimet.join(", "));
+
+// Tehtävä 2: Hintasuodatin
+function edullisemmat(raja) {
+    const halvat = tuotteet.filter((t) => t.hinta < raja);
+    return halvat;
+}
+console.table(edullisemmat(3)); // Listaa raja-arvon alittavat tuotteet taulukkoon
