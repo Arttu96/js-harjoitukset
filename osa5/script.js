@@ -17,3 +17,7 @@ for (const li of kohteet) {
 const p = document.createElement("p");
 p.textContent = `Kaikkien tuotteiden yhteishinta: ${summa.toFixed(2)} €`;
 document.body.appendChild(p);
+
+// Tehtävä 3: Kallein tuote
+const jarjestetyt = Array.from(kohteet).toSorted((a, b) => Number(b.dataset.hinta) - Number(a.dataset.hinta));
+jarjestetyt[0].classList.add("korostettu");
