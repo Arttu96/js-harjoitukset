@@ -6,3 +6,14 @@ const kohteet = document.querySelectorAll("#lista li");
 // Tehtävä 1: Otsikko ja ohje
 otsikko.textContent = "Päivän ostokset"; // Vaihtaa otsikon
 ohje.classList.add("piilotettu"); // Piilottaa ohjetekstin
+
+// Tehtävä 2: Hinnat näkyviin
+let summa=0;
+for (const li of kohteet) {
+  const hinta = Number(li.dataset.hinta);
+  summa=summa+hinta;
+  li.textContent += ` (${hinta.toFixed(2)} €)`;
+}
+const p = document.createElement("p");
+p.textContent = `Kaikkien tuotteiden yhteishinta: ${summa.toFixed(2)} €`;
+document.body.appendChild(p);
