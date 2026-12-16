@@ -6,3 +6,9 @@
 .piilotettu {
   display: none;
 }
+.taustavari {
+  background: #079e92
+}
+#lista li:nth-child(even) {
+  background: #079e92
+}

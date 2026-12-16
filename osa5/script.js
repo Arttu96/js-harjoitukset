@@ -21,3 +21,11 @@ document.body.appendChild(p);
 // Tehtävä 3: Kallein tuote
 const jarjestetyt = Array.from(kohteet).toSorted((a, b) => Number(b.dataset.hinta) - Number(a.dataset.hinta));
 jarjestetyt[0].classList.add("korostettu");
+
+// Tehtävä 4: Joka toinen rivi
+kohteet.forEach((li, index) => {
+  if (index % 2 == 1) {
+    li.classList.add("taustavari");
+  }
+} )
+// CSS-valitsimen käyttö on kätevämpää, koska sillä voi muuttaa taustavärit suoraan ilman erillistä koodia
