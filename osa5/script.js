@@ -29,3 +29,12 @@ kohteet.forEach((li, index) => {
   }
 } )
 // CSS-valitsimen käyttö on kätevämpää, koska sillä voi muuttaa taustavärit suoraan ilman erillistä koodia
+
+// Tehtävä 5: Konsolitutkimus
+// document.querySelector(".eiOle"), palauttaa arvon null
+const eiOle = document.querySelector(".eiOle");
+//eiOle.textContent = "Ei ole"; // Aiheuttaa virheilmoituksen, sillä null-arvoiselle elementille ei voi asettaa textContent-ominaisuutta
+console.log(eiOle?.textContent); // Palauttaa "undefined"
+if (eiOle) {
+  eiOle.textContent = "Ei ole"; // Auttaa suorittamaan koodin ilman virheilmoituksia
+}
