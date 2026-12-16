@@ -47,3 +47,24 @@ teema.addEventListener("click", () => {
     }
     }
 )
+
+// Tehtävä 4: Valittu hedelmä
+const lista = document.getElementById("lista");
+
+lista.addEventListener("click", function(e) {
+    if (e.target.tagName == "LI") {
+        lista.querySelectorAll("li").forEach(li => {
+            li.classList.remove("valittu");
+        });
+        e.target.classList.add("valittu");
+        let p = document.getElementById("tulos");
+        if (!p) {
+            p = document.createElement("tulos");
+            p.id = "tulos";
+            lista.after(p);
+        }
+        p.textContent = e.target.textContent;
+    }
+})
+
+
