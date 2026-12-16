@@ -8,8 +8,6 @@ nappi.addEventListener("click", () => {
 });
 
 // Tehtävä 1: Laskuri
-const nollaa = document.querySelector("#nollaa");
-const miinus = document.querySelector("#miinus");
 nollaa.addEventListener("click", () => {
     klikkaukset = 0;
     laskuri.textContent = `Klikkauksia: ${klikkaukset}`;
@@ -21,4 +19,18 @@ miinus.addEventListener("click", () => {
         laskuri.textContent = `Klikkauksia: ${klikkaukset}`;
     }
     laskuri.textContent = `Klikkauksia: ${klikkaukset}`;
+})
+
+// Tehtävä 2: Merkkilaskuri
+const syote = document.querySelector("#syote");
+const merkit = document.querySelector("#merkit");
+syote.addEventListener("input", function () {
+    let merkki = syote.value.length;
+    merkit.textContent = `${merkki} / 50 merkkiä`;
+    if (merkki > 50) {
+        syote.classList.add("yli50");
+    }
+    else {
+        syote.classList.remove("yli50");
+    }
 })
