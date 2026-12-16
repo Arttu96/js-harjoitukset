@@ -34,3 +34,16 @@ syote.addEventListener("input", function () {
         syote.classList.remove("yli50");
     }
 })
+
+// Tehtävä 3: Teemanvaihto
+const teema = document.querySelector("#teema");
+teema.addEventListener("click", () => {
+    document.body.classList.toggle("tumma");
+    if (document.body.classList.contains("tumma")) {
+        teema.textContent = "Aseta vaalea teema";
+    }
+    else {
+        teema.textContent = "Aseta tumma teema";
+    }
+    }
+)

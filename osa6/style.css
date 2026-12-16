@@ -8,3 +8,8 @@ li {
 #syote.yli50 {
     color: red;
 }
+/* Tehtävä 3 */
+body.tumma {
+    background-color: #222;
+    color: white;
+}
